@@ -1,0 +1,112 @@
+[
+  {
+    "route": "profile",
+    "section": {
+      "title": "Gestión de Usuarios",
+      "description": "Esta sección permite gestionar los usuarios del sistema, incluyendo la modificación, consulta y eliminación de usuarios.",
+      "icon": "faUsers"
+    },
+    "actions": {
+      "create": "Registrar usuario",
+      "update": "Modificar usuario",
+      "get": "Obtener lista de usuarios",
+      "delete": "Eliminar usuario"
+    }
+  },
+
+  {
+    "route": "sell",
+    "section": {
+      "title": "Gestión de Ventas de Productos",
+      "description": "Esta sección permite gestionar las ventas de productos, incluyendo el registro de ventas, visualización y modificación de registros de ventas.",
+      "icon": "faShoppingCart"
+    },
+    "actions": {
+      "create": "Registrar venta de producto",
+      "update": "Modificar venta de producto",
+      "get": "Ver ventas de productos",
+      "delete": "Eliminar registro de venta"
+    }
+  },
+  {
+    "route": "category",
+    "section": {
+      "title": "Gestión de Categorías y Productos",
+      "description": "Esta sección permite gestionar las categorías de productos, facilitando la creación, visualización, modificación y eliminación de categorías.",
+      "icon": "faTags"
+    },
+    "actions": {
+      "create": "Crear categoría de producto",
+      "update": "Modificar categoría de producto",
+      "get": "Ver categorías de productos",
+      "delete": "Eliminar categoría de producto"
+    }
+  },
+  {
+    "route": "analytics-cost-product",
+    "section": {
+      "title": "Análisis de Costos de Producción",
+      "description": "Esta sección permite gestionar los costos de producción, incluyendo el registro, visualización, modificación y eliminación de costos.",
+      "icon": "faCalculator"
+    },
+    "actions": {
+      "create": "Registrar costo de producción",
+      "update": "Modificar costo de producción",
+      "get": "Ver todos los costos de producción",
+      "delete": "Eliminar costo de producción"
+    }
+  },
+  {
+    "route": "stock-materia-prima",
+    "section": {
+      "title": "Gestión de Stock de Materia Prima",
+      "description": "Esta sección permite gestionar el stock de materia prima, incluyendo el registro, visualización, actualización y eliminación del stock.",
+      "icon": "faWarehouse"
+    },
+    "actions": {
+      "create": "Registrar stock de materia prima",
+      "update": "Actualizar stock de materia prima",
+      "get": "Ver stock de materia prima",
+      "delete": "Eliminar stock de materia prima"
+    }
+  },
+  {
+    "route": "products-material",
+    "section": {
+      "title": "Gestión Materiales/Producto",
+      "description": "Esta sección permite gestionar los materiales de los productos, incluyendo el registro, visualización, actualización y eliminación de materiales.",
+      "icon": "faCogs"
+    },
+    "actions": {
+      "create": "Registrar material de producto",
+      "update": "Actualizar material de producto",
+      "get": "Ver material de producto",
+      "delete": "Eliminar material de producto"
+    }
+  },
+  {
+    "route": "analytics-sell",
+    "section": {
+      "title": "Análisis de Ventas",
+      "description": "Esta sección permite realizar análisis de ventas, incluyendo la visualización de ventas totales por producto y análisis de tendencias.",
+      "icon": "faChartLine"
+    },
+    "actions": {
+      "getTotal": "Ver ventas totales por producto",
+      "getRevenue": "Ver ingresos totales por ventas",
+      "trendAnalysis": "Análisis de tendencias",
+      "getMonthlyTrends": "Ver tendencias de ventas del mes"
+    }
+  },
+  {
+    "route": "analytics-cost",
+    "section": {
+      "title": "Análisis de Costos",
+      "description": "Esta sección permite realizar análisis de costos, incluyendo el análisis de márgenes de beneficio.",
+      "icon": "faMoneyBillAlt"
+    },
+    "actions": {
+      "profitMargin": "Análisis de margen de beneficio"
+    }
+  }
+]
