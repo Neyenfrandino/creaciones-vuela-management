@@ -25,3 +25,7 @@ Runtime tests and dependency/security audits have not been completed. Authentica
 ## Author
 
 Neyen Frandino — software development and business process systems.
+
+## Historical dependency security notice
+
+The original dependency versions are retained for historical reference, not as a supported installation baseline. A targeted advisory review on 2026-12-11 identified known vulnerabilities affecting the historical pins for python-jose 3.3.0, python-multipart 0.0.9, Starlette 0.38.4 and h11 0.14.0. References: [CVE-2024-33664](https://github.com/advisories/GHSA-cjwg-qfpm-7377), [CVE-2024-53981](https://github.com/advisories/GHSA-59g5-xgcq-4qw3), [CVE-2024-47874](https://github.com/advisories/GHSA-f96h-pmfr-66vw), [CVE-2025-43859](https://github.com/advisories/GHSA-vqfr-h8mv-ghfj). This is not a complete dependency audit. Do not install, run or deploy this snapshot as-is. The portfolio is intended for source-code review only.
